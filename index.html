@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Maryam ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Roboto',sans-serif;}
+body{background:#fff0f5;overflow-x:hidden;position:relative;color:#333;}
+.heart{position:absolute;color:#ff4d6d;font-size:24px;animation:float 8s linear infinite;z-index:1;}
+@keyframes float{0%{transform:translateY(100vh) translateX(0) rotate(0deg);opacity:0;}50%{opacity:1;}100%{transform:translateY(-100vh) translateX(50px) rotate(360deg);opacity:0;}}
+#landing{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;background:linear-gradient(135deg,#ffd6e0,#ffe0f7);overflow:hidden;}
+#landing h1{font-size:3rem;color:#ff1a75;margin-bottom:20px;text-shadow:0 0 10px #ff4d6d,0 0 20px #ff99cc;}
+#landing p{font-size:1.5rem;color:#ff4d6d;max-width:700px;}
+.typewriter{display:inline-block;border-right:2px solid #ff4d6d;white-space:nowrap;overflow:hidden;animation:typing 6s steps(100,end),blink 0.75s step-end infinite;}
+@keyframes typing{from{width:0}to{width:100%}} @keyframes blink{50%{border-color:transparent}}
+#floatingName{font-size:2rem;color:#ff1a75;text-shadow:0 0 10px #ff4d6d,0 0 20px #ff99cc;position:absolute;top:30%;left:50%;transform:translate(-50%,-50%);animation:rotateName 15s linear infinite alternate,glow 3s ease-in-out infinite alternate;}
+@keyframes rotateName{0%{transform:translate(-50%,-50%) rotateY(0deg) rotateX(0deg);}50%{transform:translate(-50%,-50%) rotateY(180deg) rotateX(20deg);}100%{transform:translate(-50%,-50%) rotateY(360deg) rotateX(0deg);}}
+@keyframes glow{0%{text-shadow:0 0 10px #ff4d6d,0 0 20px #ff99cc;}50%{text-shadow:0 0 20px #ff4d6d,0 0 30px #ffccff;}100%{text-shadow:0 0 10px #ff4d6d,0 0 20px #ff99cc;}}
+section{padding:80px 20px;text-align:center;}
+#timeline{background:#ffe6f2;}
+.event{margin:40px 0;font-size:1.5rem;color:#ff1a75;}
+#poetry{background:#fff0f5;}
+.sparkle{color:#ff1a75;font-weight:bold;text-shadow:0 0 5px #ff4d6d,0 0 10px #ff99cc;animation:sparkle 1.5s infinite alternate;}
+@keyframes sparkle{0%{text-shadow:0 0 5px #ff4d6d,0 0 10px #ff99cc}100%{text-shadow:0 0 15px #ff4d6d,0 0 25px #ff99cc}}
+#gift{background:#ffe6f2;position:relative;}
+.gift-box{width:150px;height:150px;background:#ff4d6d;border-radius:15px;display:flex;justify-content:center;align-items:center;color:white;font-size:1.2rem;cursor:pointer;position:relative;transition:transform 0.3s,box-shadow 0.3s;z-index:2;animation:giftGlow 2s ease-in-out infinite alternate;}
+.gift-box:hover{transform:scale(1.1);box-shadow:0 0 25px #ff4d6d;}
+@keyframes giftGlow{0%{box-shadow:0 0 20px #ff4d6d,0 0 40px #ff99cc;}50%{box-shadow:0 0 30px #ff4d6d,0 0 60px #ffccff;}100%{box-shadow:0 0 20px #ff4d6d,0 0 40px #ff99cc;}}
+#fireworksCanvas,#confettiCanvas{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:1;}
+#countdown{background:#fff0f5;}
+#timer{font-size:2.5rem;color:#ff1a75;text-shadow:0 0 10px #ff4d6d;}
+.click-heart{position:absolute;font-size:24px;color:#ff1a75;pointer-events:none;animation:clickFloat 2s forwards;}
+@keyframes clickFloat{0%{transform:translateY(0) scale(1);opacity:1}100%{transform:translateY(-150px) scale(1.5);opacity:0}}
+#hugBtn{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);padding:15px 30px;background:#ff1a75;color:white;border:none;border-radius:20px;font-size:1rem;cursor:pointer;z-index:5;box-shadow:0 0 20px #ff4d6d;}
+#celebrationMsg{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);color:#ff1a75;font-size:2rem;text-align:center;background:rgba(255,255,255,0.9);padding:20px 40px;border-radius:20px;box-shadow:0 0 30px #ff4d6d;display:none;z-index:10;animation:pop 1s ease forwards;}
+@keyframes pop{0%{transform:translate(-50%,-50%) scale(0);}100%{transform:translate(-50%,-50%) scale(1);}}
+</style>
+</head>
+<body>
+
+<script>
+for(let i=0;i<40;i++){
+  let heart=document.createElement('div');
+  heart.className='heart';
+  heart.style.left=Math.random()*100+'vw';
+  heart.style.animationDuration=(5+Math.random()*5)+'s';
+  heart.style.fontSize=(10+Math.random()*30)+'px';
+  heart.innerHTML='❤️';
+  document.body.appendChild(heart);
+}
+</script>
+
+<section id="landing">
+<h1>Happy Birthday, <span class="sparkle">Maryam</span> ❤️</h1>
+<p class="typewriter">You are my world, my heart, my everything. Every moment with you is a beautiful memory I cherish forever.</p>
+<div id="floatingName">Syeda Maryam Hanzala Hussain Shah Kazmi</div>
+</section>
+
+<section id="timeline">
+<h2>Our Journey Together</h2>
+<div class="event">🌸 First Meeting</div>
+<div class="event">🌸 Special Date</div>
+<div class="event">🌸 Cherished Moments</div>
+</section>
+
+<section id="poetry">
+<h2>Poetry for You</h2>
+<p>Roses are red, violets are blue, <span class="sparkle">Maryam</span>, my heart beats only for you ❤️</p>
+<p>تیرا چہرہ ہے جیسے چاندنی، میری دنیا میں سب سے حسین <span class="sparkle">مریم</span></p>
+</section>
+
+<section id="gift">
+<h2>Click the Gift 🎁</h2>
+<div class="gift-box" id="giftBox">Open Me</div>
+<canvas id="fireworksCanvas"></canvas>
+<canvas id="confettiCanvas"></canvas>
+</section>
+
+<section id="countdown">
+<h2>Countdown to Your Birthday</h2>
+<div id="timer">00d 00h 00m 00s</div>
+</section>
+
+<button id="hugBtn">💖 Virtual Hug 💖</button>
+<div id="celebrationMsg">happy birthday miyam<br>Meri jaawn I loveeeee youuuu sooo sooo muchhh ♥️🧸✨</div>
+
+<script>
+// ===== DYNAMIC ROMANTIC COMPOSITION =====
+const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+
+function playDynamicRomantic(){
+  const chordProgression = [
+    [261.63,329.63,392.00], // C major
+    [293.66,369.99,440.00], // D minor
+    [329.63,415.30,493.88], // E minor
+    [349.23,440.00,523.25]  // F major
+  ];
+
+  const arpPatterns = [
+    [0,1,2,1],
+    [0,2,1,2],
+    [1,0,2,0],
+    [2,1,0,1]
+  ];
+
+  let chordIndex = 0;
+  function playNextChord(){
+    const chord = chordProgression[chordIndex % chordProgression.length];
+    const arp = arpPatterns[Math.floor(Math.random()*arpPatterns.length)];
+    arp.forEach((noteIdx,i)=>{
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = i%3===0?'sine':i%3===1?'triangle':'sawtooth';
+      osc.frequency.value = chord[noteIdx];
+      gain.gain.value = 0.03;
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(audioCtx.currentTime + i*0.25);
+      osc.stop(audioCtx.currentTime + (i+1)*0.25);
+    });
+    chordIndex++;
+    setTimeout(playNextChord, 1000 + Math.random()*500); // subtle variation
+  }
+
+  playNextChord();
+}
+
+document.body.addEventListener('click', ()=>{ 
+  if(audioCtx.state==='suspended'){ audioCtx.resume(); playDynamicRomantic(); } 
+}, {once:true});
+
+// ===== COUNTDOWN =====
+const birthday=new Date("2025-12-07T00:00:00").getTime();
+const timerEl=document.getElementById('timer');
+setInterval(()=>{
+  const now=new Date().getTime();
+  const diff=birthday-now;
+  const d=Math.floor(diff/(1000*60*60*24));
+  const h=Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+  const m=Math.floor((diff%(1000*60*60))/(1000*60));
+  const s=Math.floor((diff%(1000*60))/1000);
+  timerEl.innerHTML=`${d}d ${h}h ${m}m ${s}s`;
+  if(diff<=0){timerEl.innerHTML="🎉 It's Your Birthday Maryam! 🎉"; triggerCelebration();}
+},1000);
+
+// ===== PARTICLE SYSTEM =====
+const fwCanvas=document.getElementById('fireworksCanvas');
+const cfCanvas=document.getElementById('confettiCanvas');
+const fwCtx=fwCanvas.getContext('2d');
+const cfCtx=cfCanvas.getContext('2d');
+fwCanvas.width=cfCanvas.width=window.innerWidth;
+fwCanvas.height=cfCanvas.height=window.innerHeight;
+
+function triggerCelebration(){ showMessage(); launchFireworks(); launchConfetti(); }
+
+function launchFireworks(){
+  const particles=[];
+  const colors=['#ff1a75','#ff4d6d','#ff99cc','#ff66aa','#ff3399','#ffffff'];
+  for(let i=0;i<300;i++){particles.push({x:Math.random()*fwCanvas.width,y:Math.random()*fwCanvas.height/2,vx:(Math.random()-0.5)*12,vy:(Math.random()-0.5)*12,alpha:1,color:colors[Math.floor(Math.random()*colors.length)],size:Math.random()*4+2});}
+  let interval=setInterval(()=>{
+    fwCtx.clearRect(0,0,fwCanvas.width,fwCanvas.height);
+    let alive=false;
+    for(let p of particles){p.x+=p.vx;p.y+=p.vy;p.alpha-=0.02;if(p.alpha>0){alive=true;fwCtx.fillStyle=p.color;fwCtx.globalAlpha=p.alpha;fwCtx.beginPath();fwCtx.arc(p.x,p.y,p.size,0,Math.PI*2);fwCtx.fill();}}
+    if(!alive) clearInterval(interval);
+  },30);
+}
+
+function launchConfetti(){
+  const conf=[];
+  const colors=['#ff1a75','#ff4d6d','#ff99cc','#ff66aa','#ff3399','#ffffff'];
+  for(let i=0;i<200;i++){conf.push({x:Math.random()*cfCanvas.width,y:-Math.random()*cfCanvas.height,vy:Math.random()*4+2,size:Math.random()*7+4,color:colors[Math.floor(Math.random()*colors.length)],tilt:(Math.random()*10)-5});}
+  let interval=setInterval(()=>{
+    cfCtx.clearRect(0,0,cfCanvas.width,cfCanvas.height);
+    let alive=false;
+    for(const c of conf){c.y+=c.vy;c.tilt+=0.1;if(c.y<cfCanvas.height){alive=true;cfCtx.fillStyle=c.color;cfCtx.fillRect(c.x+c.tilt,c.y,c.size,c.size/4);}}
+    if(!alive) clearInterval(interval);
+  },30);
+}
+
+function showMessage(){const msg=document.getElementById('celebrationMsg');msg.style.display='block';setTimeout(()=>{msg.style.display='none';},9000);}
+
+document.getElementById('giftBox').addEventListener('click',triggerCelebration);
+
+document.body.addEventListener('click',e=>{const heart=document.createElement('div');heart.className='click-heart';heart.style.left=e.pageX+'px';heart.style.top=e.pageY+'px';heart.innerHTML='❤️';document.body.appendChild(heart);setTimeout(()=>heart.remove(),2000);});
+
+document.getElementById('hugBtn').addEventListener('click',()=>{document.body.style.transition="all 0.5s";document.body.style.transform="scale(1.05)";setTimeout(()=>{document.body.style.transform="scale(1)";},500);triggerCelebration();});
+</script>
+</body>
+</html>
